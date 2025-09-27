@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas dinamicas</title>
+    <link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+    <table style="width: 100%;" border="5">
+        <tr><th id="Animal">Animales</th><th>Frutas</th><th class="Cosas">Cosas</th></tr>
+        <tr><td>Puma</td><td>Platanos</td><td>Mesa</td></tr>
+        <tr><td>Aguila</td><td>Fresas</td><td>Sillas</td></tr>
+        <tr><td>Dragon</td><td>Fruta del dragon</td><td class="Mesa">Mesa de dragon</td></tr>
+    </table>
+
+    <table border="2">
+        <tr><th>Nombre</th><th>Apellido</th><th colspan="2">Numero</th></tr>
+        <tr><td>Axel</td><td>Molina</td><td>5537147609</td><td>5584265488</td></tr>
+    </table>
+    <table border="9">
+        <tr><th>Nombre</th><th>Apellido</th><th>Numero</th></tr>
+        <tr><td>Axel</td><td>Molina</td><td>5537147609</td></tr>
+    </table>
+    <br>
+    <br>
+    <form>
+        Introduce tu nombre <br>
+        <input type="text" name="username"
+    </form>
+    <br>
+    <br>
+    <form>
+        Nombre:<input type="text" name="Firstname"/> <br>
+        Apellido:<input type="text" name="Lastname"/> <br>
+    </form>
+    <br>
+    <br>
+    <br>
+    <form>
+        Ingresa tu direccion:<br>
+        <textarea rows="2" cols="20"></textarea>
+    </form>
+    <br>
+    <br>
+    <br>
+    <form>
+        <label for="Firstname">Nombre</label>
+         <input type="text" name="Firstname" id="Firstname">
+        <label for="Lastname">Apellido</label>
+         <input type="text" id="Lastname" name="Lastname"/><br>
+    </form>
+    <br>
+    <br>
+    <form>
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" name="password"/><br>
+    </form>
+    <br>
+    <form>
+        <label for="gender">Genero</label>
+         <input type="radio" id="gender" name="gender" value="male"/>Masculino
+         <input type="radio" id="gender" name="gender" value="female"/>Femenino
+         <input type="radio" id="gender" name="gender" value="Other"/>Otro
+    </form>
+    <br>
+    <form>
+        Pasatiempo:<br>
+        <input type="checkbox" id="sing" name="sing" value="sing"/>
+        <label for="sing">cantar</label><br>
+        <input type="checkbox" id="Football" name="Football" value="Football"/>
+        <label for="Football">Futbol</label><br>
+        <input type="checkbox" id="Reading" name="Reading" value="Reading"/>
+        <label for="Reading">Leer</label><br>
+    </form>
+</body>
+</html>
